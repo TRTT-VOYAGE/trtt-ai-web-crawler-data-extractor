@@ -1,4 +1,4 @@
-# trtt-ai-web-crawler-data-extractor
+# TRTT AI Web Crawler & Data Extractor
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
